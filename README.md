@@ -88,25 +88,4 @@ Avant de commencer, assurez-vous d'avoir les éléments suivants installés sur 
 
 ## Fonctionnement de l'agent
 
-Quand vous partagez une proposition commerciale, l'agent affiche un tableau d'analyse avec :
-
-| Critère | Description |
-|---|---|
-| Nom du client | Extrait du document |
-| ADL | Recherché dans le fichier Tableau_Client_ADL.xlsx |
-| Nom du projet | Extrait du document |
-| Montant de la proposition | Extrait du document |
-| Type d'engagement | T&M, Fixed Fees ou mix |
-| Rappel du contexte | ✅ ou ❌ |
-| Présence de RACI | ✅ ou ❌ |
-| Présence de planning | ✅ ou ❌ |
-| Présence de livrables | ✅ ou ❌ |
-| Présence de synthèse financière | ✅ ou ❌ |
-| Présence d'un modèle de gouvernance | ✅ ou ❌ |
-
-Après le tableau, vous pouvez taper un numéro (1 à 6) pour obtenir les détails d'un critère spécifique.
-- [Add API plugins](https://learn.microsoft.com/microsoft-365-copilot/extensibility/build-declarative-agents?tabs=ttk&tutorial-step=7) for agent to interact with REST APIs.
-
-## Addition information and references
-
-- [Declarative agents for Microsoft 365](https://aka.ms/teams-toolkit-declarative-agent)
+Ajoutez un fichier de proposition et demandez une analyse
