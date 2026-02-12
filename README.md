@@ -2,7 +2,7 @@
 
 Agent Microsoft 365 Copilot spécialisé dans la revue de propositions commerciales (propals). Il analyse automatiquement vos documents et extrait les informations clés : client, ADL, projet, montant, type d'engagement, et vérifie la présence des éléments essentiels (contexte, RACI, planning, livrables, synthèse financière, gouvernance).
 
-> ⚠️ **Avant de commencer**, consultez les [Prérequis](https://github.com/Avanade-Region-Gallia/ADL-Propal-Review-V4/wiki/Prérequis) pour installer les outils nécessaires.
+> ⚠️ **Pour les prérequis, voir le [Wiki](https://github.com/Avanade-Region-Gallia/ADL-Propal-Review-V4/wiki/Prérequis)**
 
 ---
 
