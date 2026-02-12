@@ -1,0 +1,39 @@
+{
+    "$schema": "https://developer.microsoft.com/en-us/json-schemas/teams/v1.24/MicrosoftTeams.schema.json",
+    "manifestVersion": "1.24",
+    "version": "1.0.0",
+    "id": "${{TEAMS_APP_ID}}",
+    "developer": {
+        "name": "My App, Inc.",
+        "websiteUrl": "https://www.example.com",
+        "privacyUrl": "https://www.example.com/privacy",
+        "termsOfUseUrl": "https://www.example.com/termofuse"
+    },
+    "icons": {
+        "color": "color.png",
+        "outline": "outline.png"
+    },
+    "name": {
+        "short": "ADL Propal Review${{APP_NAME_SUFFIX}}",
+        "full": "ADL Propal Review - Agent de revue de propositions commerciales"
+    },
+    "description": {
+        "short": "Analysez vos propositions commerciales automatiquement",
+        "full": "Agent spécialisé dans la revue de propositions commerciales (propals). Il analyse vos documents pour extraire les informations clés (client, projet, montant, type d'engagement) et vérifie la présence des éléments essentiels : contexte, RACI, planning, livrables et synthèse financière. Il fournit également des observations et recommandations pour améliorer la qualité de vos propositions."
+    },
+    "accentColor": "#FFFFFF",
+    "composeExtensions": [],
+    "permissions": [
+        "identity",
+        "messageTeamMembers"
+    ],
+    "copilotAgents": {
+        "declarativeAgents": [            
+            {
+                "id": "declarativeAgent",
+                "file": "declarativeAgent.json"
+            }
+        ]
+    },
+    "validDomains": []
+}

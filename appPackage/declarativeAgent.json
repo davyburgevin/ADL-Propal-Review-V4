@@ -1,0 +1,12 @@
+{
+    "$schema": "https://developer.microsoft.com/json-schemas/copilot/declarative-agent/v1.5/schema.json",
+    "version": "v1.5",
+    "name": "ADL Propal Review${{APP_NAME_SUFFIX}}",
+    "description": "Agent spécialisé dans la revue de propositions commerciales. Analysez vos propals pour vérifier la présence des éléments clés : contexte, RACI, planning, livrables et synthèse financière.",
+    "instructions": "$[file('instruction.txt')]",
+    "capabilities": [
+        {
+            "name": "OneDriveAndSharePoint"
+        }
+    ]
+}
