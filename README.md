@@ -2,7 +2,33 @@
 
 Agent Microsoft 365 Copilot spécialisé dans la revue de propositions commerciales (propals). Il analyse automatiquement vos documents et extrait les informations clés : client, ADL, projet, montant, type d'engagement, et vérifie la présence des éléments essentiels (contexte, RACI, planning, livrables, synthèse financière, gouvernance).
 
-> 📖 **Pour l'installation et la configuration**, consultez le [Wiki - Installation](https://github.com/Avanade-Region-Gallia/ADL-Propal-Review-V4/wiki/Installation)
+---
+
+## Récupérer le projet depuis GitHub
+
+### Si vous n'avez jamais utilisé Git
+
+1. Ouvrez un **terminal** (PowerShell ou Invite de commandes) :
+   - Appuyez sur `Windows + R`, tapez `powershell`, puis Entrée
+
+2. Naviguez vers le dossier où vous voulez stocker le projet :
+   ```
+   cd C:\Users\VOTRE_NOM\Documents
+   ```
+
+3. Clonez le dépôt :
+   ```
+   git clone https://github.com/Avanade-Region-Gallia/ADL-Propal-Review-V4.git
+   ```
+
+4. Un dossier `ADL-Propal-Review-V4` va se créer automatiquement avec tout le projet
+
+### Ouvrir le projet dans VS Code
+
+1. Ouvrez **VS Code**
+2. Allez dans **Fichier > Ouvrir le dossier** (ou `Ctrl+K Ctrl+O`)
+3. Naviguez jusqu'au dossier `ADL-Propal-Review-V4` que vous venez de cloner
+4. Cliquez sur **Sélectionner un dossier**
 
 ---
 
