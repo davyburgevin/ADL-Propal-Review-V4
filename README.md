@@ -2,62 +2,7 @@
 
 Agent Microsoft 365 Copilot spécialisé dans la revue de propositions commerciales (propals). Il analyse automatiquement vos documents et extrait les informations clés : client, ADL, projet, montant, type d'engagement, et vérifie la présence des éléments essentiels (contexte, RACI, planning, livrables, synthèse financière, gouvernance).
 
----
-
-## Prérequis
-
-Avant de commencer, assurez-vous d'avoir les éléments suivants installés sur votre poste :
-
-### 1. Visual Studio Code
-- Téléchargez et installez **VS Code** depuis [https://code.visualstudio.com/](https://code.visualstudio.com/)
-- Lancez l'installation et suivez les étapes (gardez les options par défaut)
-
-### 2. Node.js
-- Téléchargez et installez **Node.js** (version 18, 20 ou 22) depuis [https://nodejs.org/](https://nodejs.org/)
-- Choisissez la version **LTS** (recommandée)
-- Lancez l'installation et suivez les étapes (gardez les options par défaut)
-
-### 3. Extension Microsoft 365 Agents Toolkit
-- Ouvrez VS Code
-- Cliquez sur l'icône **Extensions** dans la barre latérale gauche (ou `Ctrl+Shift+X`)
-- Recherchez **Microsoft 365 Agents Toolkit**
-- Cliquez sur **Installer**
-
-### 4. Compte Microsoft 365
-- Vous devez disposer d'un **compte Microsoft 365** avec une **licence Copilot** active
-- Le **sideloading d'applications** doit être autorisé sur votre tenant
-
-### 5. Git
-- Téléchargez et installez **Git** depuis [https://git-scm.com/downloads](https://git-scm.com/downloads)
-- Lors de l'installation, gardez les options par défaut
-
----
-
-## Récupérer le projet depuis GitHub
-
-### Si vous n'avez jamais utilisé Git
-
-1. Ouvrez un **terminal** (PowerShell ou Invite de commandes) :
-   - Appuyez sur `Windows + R`, tapez `powershell`, puis Entrée
-
-2. Naviguez vers le dossier où vous voulez stocker le projet :
-   ```
-   cd C:\Users\VOTRE_NOM\Documents
-   ```
-
-3. Clonez le dépôt (copiez-collez cette commande en remplaçant l'URL par celle du dépôt) :
-   ```
-   git clone https://github.com/Avanade-Region-Gallia/ADL-Propal-Review-V4.git
-   ```
-
-4. Un dossier `ADL-Propal-Review-V4` va se créer automatiquement avec tout le projet
-
-### Ouvrir le projet dans VS Code
-
-1. Ouvrez **VS Code**
-2. Allez dans **Fichier > Ouvrir le dossier** (ou `Ctrl+K Ctrl+O`)
-3. Naviguez jusqu'au dossier `ADL-Propal-Review-V4` que vous venez de cloner
-4. Cliquez sur **Sélectionner un dossier**
+> 📖 **Pour l'installation et la configuration**, consultez le [Wiki - Installation](https://github.com/Avanade-Region-Gallia/ADL-Propal-Review-V4/wiki/Installation)
 
 ---
 
