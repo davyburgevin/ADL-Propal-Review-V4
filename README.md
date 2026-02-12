@@ -47,7 +47,7 @@ Avant de commencer, assurez-vous d'avoir les éléments suivants installés sur 
 
 3. Clonez le dépôt (copiez-collez cette commande en remplaçant l'URL par celle du dépôt) :
    ```
-   git clone https://github.com/davyburgevin/ADL-Propal-Review-V4.git
+   git clone https://github.com/Avanade-Region-Gallia/ADL-Propal-Review-V4.git
    ```
 
 4. Un dossier `ADL-Propal-Review-V4` va se créer automatiquement avec tout le projet
