@@ -34,6 +34,14 @@ Agent Microsoft 365 Copilot spécialisé dans la revue de propositions commercia
 
 ---
 
+## Extensions VS Code recommandées
+
+En plus de **Microsoft 365 Agents Toolkit** (obligatoire, voir [Prérequis](https://github.com/Avanade-Region-Gallia/ADL-Propal-Review-V4/wiki/Prérequis)), installez également :
+
+- **MCP Browser** (`cherchyk.mcpbrowser`) — Permet à GitHub Copilot d'accéder à des pages web authentifiées (SSO, Azure AD). Utile pour récupérer des données depuis des outils internes comme AEP.
+
+---
+
 ## Lancer l'agent en local
 
 1. Dans VS Code, cliquez sur l'icône **Microsoft 365 Agents Toolkit** dans la barre latérale gauche

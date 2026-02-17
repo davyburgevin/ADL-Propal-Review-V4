@@ -4,6 +4,12 @@
     "name": "ADL Propal Review${{APP_NAME_SUFFIX}}",
     "description": "Agent spécialisé dans la revue de propositions commerciales. Analysez vos propals pour vérifier la présence des éléments clés : contexte, RACI, planning, livrables et synthèse financière.",
     "instructions": "$[file('instruction.txt')]",
+    "conversation_starters": [
+        {
+            "title": "Analyser une propal",
+            "text": "Je souhaite analyser une proposition commerciale"
+        }
+    ],
     "capabilities": [
         {
             "name": "OneDriveAndSharePoint"
